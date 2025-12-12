@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Contact Us — Emerging Solutions</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="header">
+  <div class="container navbar">
+    <a href="index.html" class="logo"><div class="logo-mark">ES</div><div class="logo-text"><strong>Emerging Solutions</strong><span>Projectors • Printers • Computers • Scanners</span></div></a>
+    <button class="nav-toggle" aria-label="Toggle nav"><span></span></button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="catalog/index.html">Catalogue</a>
+      <a href="about-us.html">About</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact-us.html" class="active">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container" style="padding-top:1.4rem;">
+  <section class="card" style="display:grid; grid-template-columns:1fr 360px; gap:1rem;">
+    <div>
+      <h1>Contact Us</h1>
+      <p class="text-muted">Send us details of the product or service you need and we will reply via WhatsApp quickly. For bulk inquiries mention quantities and required delivery city.</p>
+
+      <form data-demo="true" style="margin-top:1rem;">
+        <div style="display:grid; gap:0.6rem;">
+          <label class="text-muted">Name*</label>
+          <input required placeholder="Your full name" style="padding:0.6rem; border-radius:8px; border:1px solid var(--border);" />
+          <label class="text-muted">Email*</label>
+          <input type="email" required placeholder="you@company.com" style="padding:0.6rem; border-radius:8px; border:1px solid var(--border);" />
+          <label class="text-muted">Phone</label>
+          <input placeholder="+91-" style="padding:0.6rem; border-radius:8px; border:1px solid var(--border);" />
+          <label class="text-muted">Message*</label>
+          <textarea required placeholder="Tell us about the product / quantity / city" style="padding:0.6rem; border-radius:8px; border:1px solid var(--border); min-height:120px;"></textarea>
+          <div style="display:flex; gap:0.6rem;">
+            <button class="btn btn-primary" type="submit">Send enquiry</button>
+            <a class="btn btn-outline" href="https://wa.me/919873868111?text=Hello%20Emerging%20Solutions%2C%20I%20want%20to%20enquire." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <aside class="contact-details">
+      <h3>Reach us</h3>
+      <p class="text-muted"><strong>Got questions? Call us!</strong></p>
+      <p class="text-muted"><strong>Phone:</strong> <a href="tel:+919873868111">+91 9873868111</a> , <a href="tel:01244117788">0124-4117788</a></p>
+      <p class="text-muted"><strong>Email:</strong> <a href="mailto:info@emergingsolutions.in">info@emergingsolutions.in</a></p>
+      <p class="text-muted"><strong>Address:</strong> 1st Floor, 343, Sector-9A, Near Huda Market, Gurugram - 122001 (India)</p>
+      <p style="margin-top:0.6rem;" class="text-muted"><strong>Service area:</strong> PAN India</p>
+
+      <div style="margin-top:0.8rem;">
+        <a class="btn btn-primary" href="https://wa.me/919873868111?text=Hello%20Emerging%20Solutions%2C%20I%20have%20a%20question." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+      </div>
+    </aside>
+  </section>
+</main>
+
+<footer class="footer container">
+  <div>© <span id="year"></span> Emerging Solutions</div>
+  <div class="text-muted">We usually reply quickly on WhatsApp</div>
+</footer>
+
+<div class="whatsapp-fixed">
+  <a class="whatsapp-btn" href="https://wa.me/919873868111?text=Hello%20Emerging%20Solutions%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener">💬 Enquire on WhatsApp</a>
+</div>
+
+<script src="main.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

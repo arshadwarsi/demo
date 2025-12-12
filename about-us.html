@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>About Us — Emerging Solutions</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="header">
+  <div class="container navbar">
+    <a href="index.html" class="logo"><div class="logo-mark">ES</div><div class="logo-text"><strong>Emerging Solutions</strong><span>Projectors • Printers • Computers • Scanners</span></div></a>
+    <button class="nav-toggle" aria-label="Toggle nav"><span></span></button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="catalog/index.html">Catalogue</a>
+      <a href="about-us.html" class="active">About</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact-us.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container" style="padding-top:1.4rem;">
+  <section class="card">
+    <h1>About Emerging Solutions</h1>
+    <p class="text-muted">We supply and support projectors, printers, computers, networking equipment and scanners across India. Our aim is to make buying and maintaining office technology simple for businesses — whether you need a single projector or a hundred workstations.</p>
+
+    <div style="display:grid; grid-template-columns:1fr 320px; gap:1rem; margin-top:1rem;">
+      <div>
+        <h3>Our approach</h3>
+        <p class="text-muted">Vendor-neutral advice, clear warranty guidance, and onsite installation when required. We recommend devices that fit the role and budget — not the brand. For larger deployments we provide project planning, networking design and post-sales maintenance.</p>
+
+        <h4 style="margin-top:1rem;">By the numbers</h4>
+        <ul style="color:var(--muted); margin-left:1rem;">
+          <li>10+ years working with businesses</li>
+          <li>Pan India delivery & support</li>
+          <li>Installation & AMC options</li>
+        </ul>
+      </div>
+
+      <aside class="contact-details">
+        <h4>Contact details</h4>
+        <p class="meta"><strong>Got questions? Call us!</strong></p>
+        <p class="text-muted"><strong>Phone:</strong> <a href="tel:+919873868111">+91 9873868111</a>, <a href="tel:01244117788">0124-4117788</a></p>
+        <p class="text-muted"><strong>Email:</strong> <a href="mailto:info@emergingsolutions.in">info@emergingsolutions.in</a></p>
+        <p class="text-muted"><strong>Address:</strong> 1st Floor, 343, Sector-9A, Near Huda Market, Gurugram - 122001 (India)</p>
+        <p class="text-muted"><strong>Service:</strong> PAN India</p>
+
+        <div style="margin-top:0.6rem;">
+          <a class="btn btn-primary" href="https://wa.me/919873868111?text=Hello%20Emerging%20Solutions%2C%20I%20have%20a%20question." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="footer container">
+  <div>© <span id="year"></span> Emerging Solutions</div>
+  <div class="text-muted">PAN India • Device specialists</div>
+</footer>
+
+<div class="whatsapp-fixed">
+  <a class="whatsapp-btn" href="https://wa.me/919873868111?text=Hello%20Emerging%20Solutions%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener">💬 Enquire on WhatsApp</a>
+</div>
+
+<script src="main.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
